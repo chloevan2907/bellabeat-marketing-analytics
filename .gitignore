@@ -1,0 +1,28 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# Dataset files
+*.csv
+*.xlsx
+*.json
+*.zip
+
+# Python environments
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+
+# Temporary files
+*.log
+.DS_Store
